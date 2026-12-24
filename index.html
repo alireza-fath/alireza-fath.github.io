@@ -125,8 +125,8 @@ footer{padding:76px 0;background:linear-gradient(120deg,#b7ff2e,#54d6ff);color:#
 <a class="goal" href="#collaborate"><i>→</i><b>Industry &amp; funders</b><span>Sensing and autonomy capabilities ready for real-world problems.</span></a>
 </div>
 <div class="stats">
-<div class="stat"><strong data-count="16">0</strong><span>student researchers mentored</span></div>
-<div class="stat"><strong data-count="48">0</strong><span>faculty academic advisees</span></div>
+<div class="stat"><strong data-count="16">16</strong><span>student researchers mentored</span></div>
+<div class="stat"><strong data-count="48">48</strong><span>faculty academic advisees</span></div>
 <div class="stat"><strong>2025</strong><span>NSF CPS Rising Star</span></div>
 </div></div></header>
 <div class="marquee"><div>ROBOT TEAMS — EDGE AI — MULTIMODAL SENSING — AUTONOMY — HUMAN–ROBOT COLLABORATION — ROBOT TEAMS — EDGE AI — MULTIMODAL SENSING — AUTONOMY — HUMAN–ROBOT COLLABORATION —&nbsp;</div></div>
@@ -143,7 +143,7 @@ footer{padding:76px 0;background:linear-gradient(120deg,#b7ff2e,#54d6ff);color:#
 <div class="grid">
 <article class="card reveal tilt"><span class="tag">FOR RESEARCHERS</span><h3>Heterogeneous Robot Teams for Multimodal Sensing</h3><p>Different robots, different sensors, one shared understanding of infrastructure and the environment.</p></article>
 <article class="card reveal tilt"><span class="tag">FOR INDUSTRY</span><h3>Edge-AI Autonomy &amp; Human–Robot Collaboration</h3><p>Intelligence on the device — fast, local decisions that help robots work safely alongside people.</p></article>
-<article class="card reveal tilt"><span class="tag">FOR BUILDERS</span><h3>Design &amp; Manufacturing of Application-Specific Robots</h3><p>Purpose-built machines for inspection, sensing, rehabilitation, and places people should not have to go.</p></article>
+<article class="card reveal tilt"><span class="tag">FOR BUILDERS</span><h3>Design &amp; Manufacturing of Application-Specific Robots</h3><p>Purpose-built machines for inspection, sensing, rehabilitation, and environments that are hazardous or difficult for people to access.</p></article>
 </div>
 
 <h3 class="reveal" style="font-size:30px;margin:44px 0 6px">Selected work</h3>
@@ -190,16 +190,16 @@ footer{padding:76px 0;background:linear-gradient(120deg,#b7ff2e,#54d6ff);color:#
 </div>
 <h3 class="reveal" style="font-size:26px;margin:26px 0 14px">Courses taught and teaching</h3>
 <div class="grid reveal" style="grid-template-columns:repeat(2,1fr)">
-<article class="card" style="min-height:auto"><span class="tag">ME 1140</span><h3>Mechanics of Solids</h3></article>
-<article class="card" style="min-height:auto"><span class="tag">ME 1120</span><h3>Dynamics</h3></article>
-<article class="card" style="min-height:auto"><span class="tag">ME 2111 / ME 2112</span><h3>Materials and Mechanics Lab</h3></article>
-<article class="card" style="min-height:auto"><span class="tag">ME 3990</span><h3>Computational Solids Engineering</h3></article>
-<article class="card" style="min-height:auto"><span class="tag">ME 5520</span><h3>Computational Solid Mechanics</h3></article>
-<article class="card" style="min-height:auto"><span class="tag">ME 6120</span><h3>Advanced Dynamics</h3></article>
 <article class="card" style="min-height:auto"><span class="tag">ME 5990 / EE 5990</span><h3>Edge AI and Robotics</h3></article>
 <article class="card" style="min-height:auto"><span class="tag">ME 5990 / EE 5560</span><h3>Autonomy: Robot Perception</h3></article>
-<article class="card" style="min-height:auto"><span class="tag">ME 2996</span><h3>College Honors</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 1120</span><h3>Dynamics</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 6120</span><h3>Advanced Dynamics</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 5520</span><h3>Computational Solid Mechanics</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 3990</span><h3>Computational Solids Engineering</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 1140</span><h3>Mechanics of Solids</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 2111 / ME 2112</span><h3>Materials and Mechanics Lab</h3></article>
 <article class="card" style="min-height:auto"><span class="tag">ME 3993</span><h3>Composite Manufacturing and Design</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 2996</span><h3>College Honors</h3></article>
 </div>
 <p class="note reveal">Education: Ph.D., University of Vermont</p>
 </div></section>
@@ -230,7 +230,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 setTimeout(()=>{document.querySelectorAll('.reveal.pre:not(.in)').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<window.innerHeight*1.6)el.classList.add('in')})},1400);
 addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=+el.dataset.count;let n=0;const iv=setInterval(()=>{n+=Math.ceil(end/30);if(n>=end){n=end;clearInterval(iv)}el.textContent=n},30);cio.unobserve(el)}),{threshold:.4});
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=+el.dataset.count;let n=Math.max(0,end-12);const iv=setInterval(()=>{n+=Math.ceil(end/30);if(n>=end){n=end;clearInterval(iv)}el.textContent=n},30);cio.unobserve(el)}),{threshold:.4});
 document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
 // 3D tilt on research cards
 document.querySelectorAll('.tilt').forEach(card=>{card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(800px) rotateY(${x*10}deg) rotateX(${-y*10}deg) translateY(-4px)`});card.addEventListener('mouseleave',()=>card.style.transform='')});
