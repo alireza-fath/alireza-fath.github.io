@@ -1,629 +1,236 @@
----
-layout: default
-title: "Dr. Fath"
-description: "Assistant Professor of Mechanical Engineering at University of Vermont. Research in robotics, augmented reality, and structural health monitoring."
-keywords: "Alireza Fath, University of Vermont, Academic, Research, Faculty, Professor, Robotics, Augmented Reality"
----
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alireza Fath, Ph.D. — Robotics, Edge AI, Physical AI | University of Vermont</title>
+<meta name="description" content="Alireza Fath, Ph.D. — Lecturer and AI Fellow, Mechanical Engineering, University of Vermont. Robot teams, edge-AI autonomy, and structural health monitoring. Selected publications with DOIs and BibTeX.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#04060b;color:#f4f6f8;font-family:Inter,ui-sans-serif,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{max-width:1200px;margin:auto;padding:0 28px;position:relative;z-index:3}
+#progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#b7ff2e,#54d6ff);width:0;z-index:50}
+#glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(84,214,255,.14),transparent 65%);transform:translate(-50%,-50%);z-index:1}
+nav{position:sticky;top:0;z-index:20;background:rgba(4,6,11,.82);backdrop-filter:blur(14px);border-bottom:1px solid #1c242d}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding:16px 28px}.logo{font-weight:900;letter-spacing:.1em;font-size:14px}.links{display:flex;gap:22px;color:#aeb9c4;font-size:14px}
+.hero{position:relative;padding:90px 0 70px;overflow:hidden;background:radial-gradient(900px 500px at 85% -10%,rgba(183,255,46,.12),transparent),radial-gradient(700px 500px at 0% 110%,rgba(84,214,255,.13),transparent),#04060b}
+#scene3d{position:absolute;right:-60px;top:10px;width:620px;height:620px;opacity:.9}
+.eyebrow{color:#b7ff2e;font:700 13px ui-monospace,monospace;letter-spacing:.22em;text-transform:uppercase}
+h1{font-size:clamp(62px,12vw,150px);line-height:.86;letter-spacing:-.06em;margin:20px 0}
+h1 .line{display:block;overflow:hidden}h1 .word{display:inline-block;animation:rise 1.1s cubic-bezier(.16,1,.3,1) both}h1 .d2{animation-delay:.18s}h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px #54d6ff}
+@keyframes rise{from{transform:translateY(112%) rotate(4deg)}to{transform:none}}
+.role{font-size:clamp(20px,3vw,30px);line-height:1.35;max-width:760px}.lede{max-width:700px;color:#a9bccd;font-size:18px;line-height:1.65}
+.goals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px;max-width:980px}
+.goal{display:block;background:rgba(11,15,20,.78);border:1px solid #2a3644;border-radius:18px;padding:20px;transition:.3s;backdrop-filter:blur(6px)}
+.goal:hover{transform:translateY(-5px);border-color:#b7ff2e}.goal b{font-size:18px;display:block;margin-bottom:6px}.goal span{color:#93a5b5;line-height:1.5;font-size:15px}.goal i{font-style:normal;color:#b7ff2e;font-weight:900}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#22303d;border:1px solid #22303d;margin-top:48px}.stat{background:#0b0f14;padding:26px}.stat strong{font-size:42px;display:block}.stat span{color:#93a5b5}
+.marquee{overflow:hidden;border-top:1px solid #22303d;border-bottom:1px solid #22303d;padding:14px 0;white-space:nowrap;font:700 14px ui-monospace,monospace;letter-spacing:.2em;color:#54d6ff}.marquee div{display:inline-block;animation:mq 20s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:88px 0;border-top:1px solid #1c242d;position:relative}.ghost{position:absolute;right:2%;top:8px;font-size:clamp(90px,16vw,210px);font-weight:900;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.07);line-height:1;pointer-events:none}
+.num{color:#54d6ff;font:700 13px ui-monospace,monospace;letter-spacing:.2em}h2{font-size:clamp(42px,6.5vw,76px);letter-spacing:-.04em;line-height:.98;margin:14px 0 38px}
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}.reveal.in{opacity:1;transform:none}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(160deg,#111a24,#0a0e13);border:1px solid #22303d;border-radius:24px;padding:30px;min-height:290px;transform-style:preserve-3d;transition:border-color .3s}.card:hover{border-color:#54d6ff}.card h3{font-size:25px;line-height:1.2}.card p{color:#9fb0bf;line-height:1.65}.tag{display:inline-block;color:#b7ff2e;font:700 12px ui-monospace,monospace;letter-spacing:.14em;border:1px solid #33502a;border-radius:999px;padding:7px 11px;margin-bottom:14px}
+.item{display:grid;grid-template-columns:150px 1fr;gap:28px;padding:24px 0;border-top:1px solid #22303d}.item time{color:#b7ff2e;font-family:ui-monospace,monospace}.item h3{margin:0 0 6px;font-size:22px}.muted{color:#9fb0bf;line-height:1.65}
+.caps{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.cap{border:1px solid #22303d;border-radius:18px;padding:24px;background:#0b0f14}.cap b{font-size:19px}.cap p{color:#9fb0bf;line-height:1.6}
+.courses{display:flex;flex-wrap:wrap;gap:12px}.pill{border:1px solid #344454;border-radius:999px;padding:12px 17px;transition:.25s}.pill:hover{background:#b7ff2e;color:#071006;transform:translateY(-2px)}
+footer{padding:76px 0;background:linear-gradient(120deg,#b7ff2e,#54d6ff);color:#071006}footer h2{margin-bottom:12px}footer p{font-size:19px;line-height:1.55}.note{opacity:.65;font-size:13px;margin-top:24px}
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="hero-title">Alireza Fath, Ph.D.</h1>
-                    <p class="hero-subtitle">Lecturer, Faculty of Mechanical Engineering</p>
-                    <p class="hero-affiliation">University of Vermont</p>
-                    <p class="hero-description">
-                        Alireza Fath has been a Lecturer in the Department of Mechanical Engineering at the University of Vermont since 2025. He earned his Ph.D. in Mechanical Engineering from UVM and subsequently completed postdoctoral research in the department, where he integrated robotics, augmented reality, computer vision, and machine learning into cyber–physical systems for structural health monitoring. His work spans swarm robotics, human–robot collaboration, and advanced sensing for structural assessment, with applications in home and structural maintenance. He is committed to training students to advance engineering technologies that deliver practical solutions to real‑world challenges.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#about" class="btn btn-primary">Learn More</a>
-                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <img src="Photo.jpg" alt="Dr. Alireza Fath" class="profile-photo">
-                </div>
-            </div>
-        </div>
-    </section>
+/* FILM: pinned scroll movie */
+.hero .wrap{animation:push 7s cubic-bezier(.16,1,.3,1) both}@keyframes push{from{transform:scale(.96);opacity:.4}to{transform:scale(1);opacity:1}}
+.film{height:320vh;position:relative;border-top:1px solid #1c242d;background:#02040a}
+.film-stage{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center;justify-content:center}
+#filmCanvas{position:absolute;inset:0;width:100%;height:100%}
+.film-caption{position:absolute;left:6%;bottom:12%;max-width:640px;z-index:4;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .5s}
+.film-caption.on{opacity:1;transform:none}
+.film-caption .num{color:#b7ff2e}
+.film-caption h3{font-size:clamp(44px,7vw,88px);line-height:.95;letter-spacing:-.04em;margin:10px 0}
+.film-caption p{color:#a9bccd;font-size:19px;line-height:1.6;max-width:520px}
+.film-ui{position:absolute;top:22px;left:6%;right:6%;display:flex;justify-content:space-between;font:700 12px ui-monospace,monospace;letter-spacing:.2em;color:#7f93a6;z-index:4}
+.film-bar{position:absolute;bottom:0;left:0;height:4px;background:linear-gradient(90deg,#b7ff2e,#54d6ff);width:0;z-index:5}
+.letterbox:before,.letterbox:after{content:"";position:absolute;left:0;right:0;height:5vh;background:#000;z-index:3}
+.letterbox:before{top:0}.letterbox:after{bottom:0}
+@media(max-width:900px){#scene3d{opacity:.35;right:-180px}.goals,.grid,.caps,.stats{grid-template-columns:1fr}.links{display:none}.item{grid-template-columns:1fr;gap:6px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<div id="progress"></div><div id="glow"></div>
+<nav><div class="wrap"><div class="logo">ALIREZA FATH, Ph.D.</div><div class="links"><a href="#research">Research</a><a href="#students">Students</a><a href="#collaborate">Collaborate</a><a href="#contact">Contact</a></div></div></nav>
+<header class="hero"><canvas id="scene3d" width="620" height="620"></canvas><div class="wrap">
+<div class="eyebrow">Robotics · Physical AI · Edge AI</div>
+<h1><span class="line"><span class="word">ALIREZA</span></span><span class="line"><span class="word d2"><em>FATH</em></span></span></h1>
+<p class="role"><b>Lecturer and AI Fellow</b><br>Department of Mechanical Engineering<br>University of Vermont</p>
+<p class="lede">I build intelligent robots and physical AI systems that sense, decide, and act in the real world — from heterogeneous robot teams to edge-AI autonomy and human–robot collaboration.</p>
+<div class="goals">
+<a class="goal" href="#students"><i>01 →</i><b>For students</b><span>Build real robots, learn by doing.</span></a>
+<a class="goal" href="#research"><i>02 →</i><b>Read the research</b><span>Robot teams, multimodal sensing, and edge AI — on Google Scholar.</span></a>
+<a class="goal" href="#collaborate"><i>03 →</i><b>Industry &amp; funders</b><span>Sensing and autonomy capabilities ready for real-world problems.</span></a>
+</div>
+<div class="stats">
+<div class="stat"><strong data-count="16">0</strong><span>student researchers mentored</span></div>
+<div class="stat"><strong data-count="48">0</strong><span>faculty academic advisees</span></div>
+<div class="stat"><strong>2025</strong><span>NSF CPS Rising Star</span></div>
+</div></div></header>
+<div class="marquee"><div>ROBOT TEAMS — EDGE AI — MULTIMODAL SENSING — AUTONOMY — HUMAN–ROBOT COLLABORATION — ROBOT TEAMS — EDGE AI — MULTIMODAL SENSING — AUTONOMY — HUMAN–ROBOT COLLABORATION —&nbsp;</div></div>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="about-content one-column">
-                <!-- Education -->
-                <div class="about-block">
-                    <h3><i class="fas fa-graduation-cap"></i> Education</h3>
-                    <p>Ph.D., Mechanical Engineering — University of Vermont</p>
-                </div>
+<div class="film" id="film"><div class="film-stage letterbox">
+<canvas id="filmCanvas"></canvas>
+<div class="film-ui"><span>THE FILM — SCROLL TO PLAY</span><span id="filmScene">SCENE 1 / 3</span></div>
+<div class="film-caption on" data-scene="0"><div class="num">SCENE 1 — SENSE</div><h3>Robots that<br>see together.</h3><p>Heterogeneous robot teams, each carrying different sensors, build one shared picture of the world.</p></div>
+<div class="film-caption" data-scene="1"><div class="num">SCENE 2 — DECIDE</div><h3>Intelligence<br>on the edge.</h3><p>Edge AI decides on the device — fast, local, and safe alongside people. No waiting for the cloud.</p></div>
+<div class="film-caption" data-scene="2"><div class="num">SCENE 3 — ACT</div><h3>Built for<br>the real world.</h3><p>Purpose-built robots for inspection, sensing, and places people should not have to go.</p></div>
+<div class="film-bar" id="filmBar"></div>
+</div></div>
+<section id="research"><div class="ghost">01</div><div class="wrap"><div class="num reveal">01 / RESEARCH</div><h2 class="reveal">Robots that<br>cooperate.</h2>
+<div class="grid">
+<article class="card reveal tilt"><span class="tag">FOR RESEARCHERS</span><h3>Heterogeneous Robot Teams for Multimodal Sensing</h3><p>Different robots, different sensors, one shared understanding of infrastructure and the environment.</p></article>
+<article class="card reveal tilt"><span class="tag">FOR RESEARCHERS</span><h3>Edge-AI Autonomy &amp; Human–Robot Collaboration</h3><p>Intelligence on the device — fast, local decisions that help robots work safely alongside people.</p></article>
+<article class="card reveal tilt"><span class="tag">FOR BUILDERS</span><h3>Design &amp; Manufacturing of Application-Specific Robots</h3><p>Purpose-built machines for inspection, sensing, rehabilitation, and places people should not have to go.</p></article>
+</div>
 
-                <!-- Areas of expertise -->
-                <div class="about-block">
-                    <h3><i class="fas fa-microscope"></i> Areas of expertise</h3>
-                    <p>Cyber‑physical systems, structural health monitoring, swarm robotics, augmented reality, dynamics, solid mechanics, and control.</p>
-                </div>
+<h3 class="reveal" style="font-size:30px;margin:44px 0 6px">Selected work</h3>
+<p class="muted reveal" style="margin-bottom:8px">Eight papers to start from — DOI opens the publisher page; BibTeX is one click. Citation counts: Google Scholar, September 2026.</p>
+<div class="item reveal"><time>2025 · 4 citations</time><div><h3>HeSARIC: A Heterogeneous Cyber–Physical Robotic Swarm Framework for Structural Health Monitoring with Augmented Reality Representation</h3><p class="muted">Fath et al. — Micromachines, 16(4), 460</p><p style="margin-top:8px"><a href="https://doi.org/10.3390/mi16040460" target="_blank" rel="noopener"><b>DOI ↗</b></a> &nbsp;·&nbsp; <button class="bibbtn" data-bib="fath2025hesaric" type="button">Copy BibTeX</button></p></div></div>
+<div class="item reveal"><time>2024 · 12 citations</time><div><h3>MARSBot: A Bristle-Bot Microrobot with Augmented Reality Steering Control for Wireless Structural Health Monitoring</h3><p class="muted">Fath et al. — Micromachines, 15(2), 202</p><p style="margin-top:8px"><a href="https://doi.org/10.3390/mi15020202" target="_blank" rel="noopener"><b>DOI ↗</b></a> &nbsp;·&nbsp; <button class="bibbtn" data-bib="fath2024marsbot" type="button">Copy BibTeX</button></p></div></div>
+<div class="item reveal"><time>2024 · 17 citations</time><div><h3>Indoor Infrastructure Maintenance Framework Using Networked Sensors, Robots, and Augmented Reality Human Interface</h3><p class="muted">Fath et al. — Future Internet, 16(5), 170</p><p style="margin-top:8px"><a href="https://doi.org/10.3390/fi16050170" target="_blank" rel="noopener"><b>DOI ↗</b></a> &nbsp;·&nbsp; <button class="bibbtn" data-bib="fath2024indoor" type="button">Copy BibTeX</button></p></div></div>
+<div class="item reveal"><time>2025 · 1 citation</time><div><h3>GPR Sensing and Visual Mapping Through 4G-LTE, 5G, Wi-Fi HaLow, and Wi-Fi Hotspots with Edge Computing and AR Representation</h3><p class="muted">Tanch, Fath, Hanna, Xia &amp; Huston — Applied Sciences, 15(12), 6552</p><p style="margin-top:8px"><a href="https://doi.org/10.3390/app15126552" target="_blank" rel="noopener"><b>DOI ↗</b></a> &nbsp;·&nbsp; <button class="bibbtn" data-bib="tanch2025" type="button">Copy BibTeX</button></p></div></div>
+<div class="item reveal"><time>2026</time><div><h3>Elastodynamic Structural Deployment with Frangible Unfolding</h3><p class="muted">Macdonald, Fath, Hanna &amp; Huston — AIAA Journal, 64(5), 2927–2946</p><p style="margin-top:8px"><a href="https://doi.org/10.2514/1.J065857" target="_blank" rel="noopener"><b>DOI ↗</b></a> &nbsp;·&nbsp; <button class="bibbtn" data-bib="macdonald2026" type="button">Copy BibTeX</button></p></div></div>
+<div class="item reveal"><time>2020 · 37 citations</time><div><h3>Semi-active vibration control of a semi-submersible offshore wind turbine using a tuned liquid multi-column damper</h3><p class="muted">Fath, Yazdi &amp; Eghtesad — Journal of Ocean Engineering and Marine Energy, 6(3), 243–262</p><p style="margin-top:8px"><a href="https://doi.org/10.1007/s40722-020-00171-x" target="_blank" rel="noopener"><b>DOI ↗</b></a> &nbsp;·&nbsp; <button class="bibbtn" data-bib="fath2020" type="button">Copy BibTeX</button></p></div></div>
+<div class="item reveal"><time>2026</time><div><h3>Transient Simulation and Optimization of Windage Loss in Flywheel Energy Storage Systems</h3><p class="muted">Gould &amp; Fath — Inventions, 11(3), 63</p><p style="margin-top:8px"><a href="https://doi.org/10.3390/inventions11030063" target="_blank" rel="noopener"><b>DOI ↗</b></a> &nbsp;·&nbsp; <button class="bibbtn" data-bib="gould2026" type="button">Copy BibTeX</button></p></div></div>
+<div class="item reveal"><time>2022 · 46 citations</time><div><h3>Recent Advances in the Application of Piezoelectric Materials in Microrobotic Systems</h3><p class="muted">Fath, Xia &amp; Li — Micromachines, 13(9), 1422</p><p style="margin-top:8px"><a href="https://doi.org/10.3390/mi13091422" target="_blank" rel="noopener"><b>DOI ↗</b></a> &nbsp;·&nbsp; <button class="bibbtn" data-bib="fath2022" type="button">Copy BibTeX</button></p></div></div>
+<p class="reveal" style="margin-top:26px"><a href="https://scholar.google.com/citations?user=f2PL_EAAAAAJ" target="_blank" rel="noopener"><b>Full publication record on Google Scholar ↗</b></a></p>
+</div></section>
+<section id="credibility"><div class="ghost">02</div><div class="wrap"><div class="num reveal">02 / RECOGNITION</div><h2 class="reveal">Recent signals.</h2>
+<div class="item reveal"><time>2026</time><div><h3>PI, NVIDIA Academic Grant Program</h3><p class="muted">Awarded October 2026.</p></div></div>
+<div class="item reveal"><time>2026</time><div><h3>AI Fellow, UVM Mechanical Engineering</h3><p class="muted">Selected by faculty vote.</p></div></div>
+<div class="item reveal"><time>2026</time><div><h3>Best Poster, VTrans Research Symposium</h3><p class="muted">Culvert inspection robots.</p></div></div>
+<div class="item reveal"><time>2025</time><div><h3>NSF Cyber-Physical Systems Rising Star</h3><p class="muted">Also: Outstanding Doctoral Dissertation Award, University of Vermont.</p></div></div>
+</div></section>
+<section id="students"><div class="ghost">03</div><div class="wrap"><div class="num reveal">03 / FOR STUDENTS</div><h2 class="reveal">Learn by<br>building.</h2>
+<p class="lede reveal">Hands-on mechanical engineering, robotics, and edge AI — students design, test, break, and improve real systems. Mentoring: 16 student researchers and 48 faculty academic advisees.</p>
+<div class="caps reveal" style="margin-bottom:18px">
+<div class="cap"><b>662 students taught and teaching</b><p>Total across all courses since Spring 2025, including Spring 2027.</p></div>
+</div>
+<h3 class="reveal" style="font-size:26px;margin:26px 0 14px">Courses taught and teaching</h3>
+<div class="grid reveal" style="grid-template-columns:repeat(2,1fr)">
+<article class="card" style="min-height:auto"><span class="tag">ME 1140</span><h3>Mechanics of Solids</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 1120</span><h3>Dynamics</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 2111 / ME 2112</span><h3>Materials and Mechanics Lab</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 3990</span><h3>Computational Solids Engineering</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 5520</span><h3>Computational Solid Mechanics</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 6120</span><h3>Advanced Dynamics</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 5990 / EE 5990</span><h3>Edge AI and Robotics</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 5990 / EE 5560</span><h3>Autonomy: Robot Perception</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 2996</span><h3>College Honors</h3></article>
+<article class="card" style="min-height:auto"><span class="tag">ME 3993</span><h3>Composite Manufacturing and Design</h3></article>
+</div>
+<p class="note reveal">Education: Ph.D., University of Vermont</p>
+</div></section>
+<section id="collaborate"><div class="ghost">04</div><div class="wrap"><div class="num reveal">04 / INDUSTRY &amp; FUNDERS</div><h2 class="reveal">Capabilities that<br>ship to the field.</h2>
+<div class="caps">
+<div class="cap reveal"><b>Multimodal infrastructure sensing</b><p>Robot teams carrying complementary sensors for inspection and monitoring — including culvert inspection robots recognized at the VTrans Research Symposium.</p></div>
+<div class="cap reveal"><b>Edge-AI autonomy</b><p>On-device intelligence for robots that must decide fast, locally, and safely alongside people.</p></div>
+<div class="cap reveal"><b>Application-specific robot design</b><p>Purpose-built platforms, from morphing antennas and space systems to mobility and rehabilitation robots.</p></div>
+<div class="cap reveal"><b>A funded, recognized track record</b><p>PI, NVIDIA Academic Grant Program (2026). NSF CPS Rising Star (2025). Collaborator on NSF and NASA-supported projects.</p></div>
+</div></div></section>
+<footer id="contact"><div class="wrap"><div class="num" style="color:#071006">05 / CONTACT</div><h2>Let’s build<br>what’s next.</h2>
+<p>Department of Mechanical Engineering, University of Vermont</p>
+<p><a href="https://scholar.google.com/citations?user=f2PL_EAAAAAJ" target="_blank" rel="noopener"><b>Google Scholar ↗</b></a></p>
+<p class="note">© 2026 Alireza Fath — Department of Mechanical Engineering, University of Vermont.</p>
+</div></footer>
+<script>
+// Rotating 3D point-sphere (robot swarm in 3D), mouse parallax
+const cv=document.getElementById('scene3d'),ctx=cv.getContext('2d');let mx=0,my=0,t=0;
+addEventListener('mousemove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;const g=document.getElementById('glow');g.style.left=e.clientX+'px';g.style.top=e.clientY+'px'});
+const pts=[];for(let i=0;i<220;i++){const th=Math.random()*Math.PI*2,ph=Math.acos(2*Math.random()-1),r=190+Math.random()*60;pts.push({th,ph,r})}
+(function loop(){t+=.004;ctx.clearRect(0,0,620,620);const cx=310,cy=310;
+pts.forEach(p=>{const a=p.th+t+mx, b=p.ph+my*.6;const x3=Math.sin(b)*Math.cos(a)*p.r, y3=Math.cos(b)*p.r, z3=Math.sin(b)*Math.sin(a)*p.r;const s=420/(420+z3);const X=cx+x3*s, Y=cy+y3*s;ctx.fillStyle=z3>0?'#b7ff2e':'#54d6ff';ctx.globalAlpha=.35+.65*s*.7;ctx.beginPath();ctx.arc(X,Y,2.2*s,0,7);ctx.fill()});
+ctx.globalAlpha=1;requestAnimationFrame(loop)})();
+// Scroll progress + reveals + animated counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,end=+el.dataset.count;let n=0;const iv=setInterval(()=>{n+=Math.ceil(end/30);if(n>=end){n=end;clearInterval(iv)}el.textContent=n},30);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+// 3D tilt on research cards
+document.querySelectorAll('.tilt').forEach(card=>{card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`perspective(800px) rotateY(${x*10}deg) rotateX(${-y*10}deg) translateY(-4px)`});card.addEventListener('mouseleave',()=>card.style.transform='')});
 
-                <!-- Awards & achievements (moved here from Certificates) -->
-                <div class="about-block">
-                    <h3><i class="fas fa-award"></i> Awards &amp; achievements</h3>
-                    <ul class="awards-compact">
-                        <li>
-                            <strong>Outstanding Doctoral Dissertation Award</strong> — University of Vermont
-                            <br>
-                            <em>The Outstanding Doctoral Dissertation Award recognizes exceptional work on behalf of a doctoral student, as demonstrated by their dissertation, including significant contributions to their field of study.</em>
-                        </li>
-                        <li>
-                            <strong>Mechanical Engineer Graduate Research Award</strong> — UVM College of Engineering and Mathematical Sciences
-                            <em>For excellence in performance and greatest promise of success.</em>
-                        </li>
-                        <li>
-                            <strong>2025 NSF Cyber‑Physical Systems (CPS) Rising Star</strong>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+// Pinned scroll film: scroll is the playhead
+const film=document.getElementById('film'),fc=document.getElementById('filmCanvas'),fx=fc.getContext('2d');
+let FW,FH,bots=[];
+function fsize(){FW=fc.width=fc.offsetWidth;FH=fc.height=fc.offsetHeight;bots=Array.from({length:26},(_,i)=>({x:Math.random()*FW,y:Math.random()*FH,hue:i%2}))}
+fsize();addEventListener('resize',fsize);
+let filmP=0;
+addEventListener('scroll',()=>{const r=film.getBoundingClientRect(),total=film.offsetHeight-innerHeight;filmP=Math.min(1,Math.max(0,-r.top/total));
+document.getElementById('filmBar').style.width=(filmP*100)+'%';
+const sc=filmP<.34?0:filmP<.67?1:2;document.getElementById('filmScene').textContent='SCENE '+(sc+1)+' / 3';
+document.querySelectorAll('.film-caption').forEach(c=>c.classList.toggle('on',+c.dataset.scene===sc))},{passive:true});
+(function floop(){fx.clearRect(0,0,FW,FH);
+ // sensor rings expanding from center, scale with progress
+ const cx=FW*.68,cy=FH*.45;
+ for(let k=0;k<3;k++){const rad=((filmP*900+k*160)%480);fx.strokeStyle=`rgba(84,214,255,${1-rad/480})`;fx.lineWidth=2;fx.beginPath();fx.arc(cx,cy,rad,0,7);fx.stroke()}
+ bots.forEach((b,i)=>{const tx=cx+Math.cos(i*2.4+filmP*4)* (120+filmP*220), ty=cy+Math.sin(i*2.4+filmP*4)*(70+filmP*130);b.x+=(tx-b.x)*.04;b.y+=(ty-b.y)*.04;fx.fillStyle=b.hue?'#54d6ff':'#b7ff2e';fx.beginPath();fx.arc(b.x,b.y,5,0,7);fx.fill();
+  bots.forEach(o=>{const d=Math.hypot(b.x-o.x,b.y-o.y);if(d<110){fx.strokeStyle='rgba(183,255,46,.25)';fx.beginPath();fx.moveTo(b.x,b.y);fx.lineTo(o.x,o.y);fx.stroke()}})});
+ requestAnimationFrame(floop)})();
+</script>
 
-    <!-- Research Section -->
-    <section id="research" class="research">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Research Interests</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="research-content">
-                <div class="research-overview">
-                    <p class="lead">My research encompasses cyber-physical systems for structural health monitoring that requires understanding of swarm robotics, augmented reality, dynamics, solids mechanics and control.</p>
-                </div>
-                <div class="research-areas">
-                    <div class="research-card">
-                        <div class="research-icon">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <h3>Robotics & Augmented Reality</h3>
-                        <p>Development of swarm microrobots and sensor nodes in overlayed augmented reality wireless networks, 
-                        with specific focus on structural health monitoring. Interdisciplinary collaboration 
-                        with three universities on a $4 million NSF project.</p>
-                    </div>
-                    <div class="research-card">
-                        <div class="research-icon">
-                            <i class="fas fa-satellite"></i>
-                        </div>
-                        <h3>Morphing Antennas & Space Systems</h3>
-                        <p>Designing and dynamic modeling of novel morphing antennas for 
-                        space deployments in NASA projects. Focus on innovative solutions for unfolding mechanisms.</p>
-                    </div>
-                    <div class="research-card">
-                        <div class="research-icon">
-                            <i class="fas fa-wind"></i>
-                        </div>
-                        <h3>Wind Turbine Vibration & Control</h3>
-                        <p>Designing and evaluating semi-active control systems for vibration suppression of 
-                        semi-submersible offshore wind turbines with tuned liquid multi-column dampers.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Teaching Section -->
-    <section id="teaching" class="teaching">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Teaching</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="teaching-content">
-                <div class="teaching-philosophy">
-                    <h3>Teaching Philosophy</h3>
-                    <p>
-                        My teaching philosophy is student-centered and fosters critical thinking and hands-on learning in engineering education. 
-                        I believe in connecting theoretical concepts to real-world applications, particularly in dynamics, solid mechanics, numerical simulation, 
-                        and structural monitoring. I engage students through interactive problem-solving sessions, laboratory experiments, real-world application presentations, 
-                        and project-based learning that mirrors current research and industry challenges. My goal is to inspire students to become 
-                        innovative engineers who can tackle complex problems with both analytical rigor and creative thinking.
-                    </p>
-                </div>
-                <div class="courses">
-                    <h3>Courses</h3>
-                    <div class="course-list">
-                        <div class="course-item">
-                            <h4>ME 6120 - Advanced Dynamics</h4>
-                        </div>
-                        <div class="course-item">
-                            <h4>ME 5520 - Computational Solid Mechanics</h4>
-                        </div>
-                        <div class="course-item">
-                            <h4>ME 3990 - Computational Solids Engr</h4>
-                        </div>
-                        <div class="course-item">
-                            <h4>ME 2111 - Materials and Mechanics Lab</h4>
-                        </div>
-                        <div class="course-item">
-                            <h4>ME 1140 - Mechanics of Solids</h4>
-                        </div>
-                    </div>
-                </div>
-                <div class="mentoring">
-                    <h3>Advising & Mentoring</h3>
-                    <div class="mentoring-content">
-                        <p>
-                            I am committed to mentoring the next generation of engineers and researchers. My mentoring approach 
-                            emphasizes collaborative learning, where students are encouraged to develop independent research skills 
-                            while working on cutting-edge projects in robotics, developing microrobots, designing novel mechanisms, and structural health monitoring. 
-                            I provide guidance in research methodology, technical writing, and prototype development to prepare 
-                            students for successful careers in academia and industry.
-                        </p>
-                        <div class="mentoring-stats">
-                            <div class="stat-item">
-                                <h4>Graduate research</h4>
-                                <p>2 MS students mentored (morphing antenna design and sensor integration)</p>
-                            </div>
-                            <div class="stat-item">
-                                <h4>Undergraduate research</h4>
-                                <p>7 undergraduate researchers mentored (robotics, SHM, and sensor integration)</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Publications Section -->
-    <section id="publications" class="publications">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Publications</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="publications-content">
-                <div class="publications-intro">
-                    <p>Below is a selection of my recent publications with summaries and related materials.</p>
-                    <p>For a complete list, please visit my <a href="https://scholar.google.com/citations?user=f2PL_EAAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>.</p>
-                </div>
-                
-                <!-- Journal Publications -->
-                <div class="publication-category">
-                    <h3 class="category-title">Journal Publications</h3>
-                    <div class="publications-list">
-                        <!-- 2025 Micromachines -->
-                        <div class="publication-item featured">
-                            <div class="publication-year">2025</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">HeSARIC: A Heterogeneous Cyber–Physical Robotic Swarm Framework for Structural Health Monitoring with Augmented Reality Representation</h4>
-                                        <p class="publication-authors"><strong>A. Fath</strong>, C. Sauter, Y. Liu, B. Gamble, D. Burns, E. Trombley, S.K.R. Sathi, T. Xia, D. Huston</p>
-                                        <p class="publication-venue"><em>Micromachines (MDPI)</em>, 16(4):460</p>
-                                        <div class="publication-abstract">
-                                            <p><strong>Summary:</strong> We propose a cyber–physical framework that integrates heterogeneous mobile robots, microrobots, and distributed sensors with augmented reality human–robot interfaces for structural health monitoring. The system leverages edge computing and machine learning for crack segmentation and deformation measurements, enabling collaborative inspection in confined spaces with AR/PC visualization.</p>
-                                        </div>
-                                        <div class="publication-links">
-                                            <a href="https://www.mdpi.com/2072-666X/16/4/460" class="pub-link" title="View Article" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> Article</a>
-                                            <a href="https://doi.org/10.3390/mi16040460" class="pub-link" title="DOI" target="_blank" rel="noopener noreferrer"><i class="fas fa-link"></i> DOI</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 2025 Applied Sciences (example GPR paper) -->
-                        <div class="publication-item">
-                            <div class="publication-year">2025</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">GPR Sensing and Visual Mapping Through 4G-LTE, 5G, Wi-Fi HaLow, and Wi-Fi Hotspots with Edge Computing and AR Representation</h4>
-                                        <p class="publication-authors">S. Tanch, <strong>A. Fath</strong>, N. Hanna, T. Xia, D. Huston</p>
-                                        <p class="publication-venue"><em>Applied Sciences (MDPI)</em></p>
-                                        <div class="publication-abstract">
-                                            <p><strong>Summary:</strong> Integrates GPR sensing with RealSense camera and augmented reality interfaces to support subsurface defect detection and operator guidance during infrastructure assessment. The workflow combines edge processing with human–robot teamwork for near real‑time inspection.</p>
-                                        </div>
-                                        <div class="publication-links">
-                                            <a href="https://www.mdpi.com/2076-3417/15/12/6552" class="pub-link" title="Article link to be added"><i class="fas fa-external-link-alt"></i> Article</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 2024 Future Internet -->
-                        <div class="publication-item">
-                            <div class="publication-year">2024</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">Indoor Infrastructure Maintenance Framework Using Networked Sensors, Robots, and Augmented Reality Human Interface</h4>
-                                        <p class="publication-authors"><strong>A. Fath</strong>, N. Hanna, Y. Liu, S. Tanch, T. Xia, D. Huston</p>
-                                        <p class="publication-venue"><em>Future Internet (MDPI)</em>, 16(5):170</p>
-                                        <div class="publication-abstract">
-                                            <p><strong>Summary:</strong> Describes a Home Maintenance 4.0 framework combining networked sensors, QR codes, microrobots, and edge ML with AR/PC interfaces for collaborative indoor maintenance. Demonstrations include LiDAR mapping, confined space inspection, acoustic pump monitoring, and leak detection.</p>
-                                        </div>
-                                        <div class="publication-links">
-                                            <a href="https://www.mdpi.com/1999-5903/16/5/170" class="pub-link" title="View Article" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> Article</a>
-                                            <a href="https://doi.org/10.3390/fi16050170" class="pub-link" title="DOI" target="_blank" rel="noopener noreferrer"><i class="fas fa-link"></i> DOI</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 2024 Micromachines -->
-                        <div class="publication-item">
-                            <div class="publication-year">2024</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">MARSBot: A Bristle‑Bot Microrobot with Augmented Reality Steering Control for Wireless Structural Health Monitoring</h4>
-                                        <p class="publication-authors"><strong>A. Fath</strong>, Y. Liu, T. Xia, D. Huston</p>
-                                        <p class="publication-venue"><em>Micromachines (MDPI)</em>, 15(2):202</p>
-                                        <div class="publication-abstract">
-                                            <p><strong>Summary:</strong> Presents a bristle‑bot microrobot with a centrifugal yaw‑steering control scheme operating within an AR‑enabled network. Dynamics are modeled across multiple cases, and prototypes demonstrate remote inspection with real‑time AR visualization.</p>
-                                        </div>
-                                        <div class="publication-links">
-                                            <a href="https://www.mdpi.com/2072-666X/15/2/202" class="pub-link" title="View Article" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> Article</a>
-                                            <a href="https://doi.org/10.3390/mi15020202" class="pub-link" title="DOI" target="_blank" rel="noopener noreferrer"><i class="fas fa-link"></i> DOI</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="publication-item">
-                            <div class="publication-year">2023</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">Structural Health Monitoring with Robot and Augmented Reality Teams</h4>
-                                        <p class="publication-authors"><strong>A. Fath</strong>, Y. Liu, S. Tanch, N. Hanna, T. Xia, D. Huston</p>
-                                        <p class="publication-venue"><em>Structural Health Monitoring 2023</em></p>
-                                        <div class="publication-abstract">
-                                            <p><strong>Summary:</strong> Presents a structural health monitoring workflow that coordinates mobile robots and distributed sensors with augmented reality human–robot interfaces. Demonstrations include crack segmentation with edge ML, LiDAR mapping in confined spaces, and collaborative AR visualization to support inspection and decision‑making.</p>
-                                        </div>
-                                        <div class="publication-links">
-                                            <a href="https://doi.org/10.12783/shm2023/36979" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-link"></i> DOI</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-
-                        <!-- 2022 Microrobotics Review -->
-                        <div class="publication-item">
-                            <div class="publication-year">2022</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">Recent Advances in the Application of Piezoelectric Materials in Microrobotic Systems</h4>
-                                        <p class="publication-authors"><strong>A. Fath</strong>, T. Xia, W. Li</p>
-                                        <p class="publication-venue"><em>Micromachines</em>, 13(9), 1422</p>
-                                        <div class="publication-abstract">
-                                            <p><strong>Summary:</strong> Reviews piezoelectric actuation and sensing in microrobots, highlighting materials, mechanisms, and application trends.</p>
-                                        </div>
-                                        <div class="publication-links">
-                                            <a href="https://doi.org/10.3390/mi13091422" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-link"></i> DOI</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 2020 Ocean Engineering & Marine Energy -->
-                        <div class="publication-item">
-                            <div class="publication-year">2020</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">Semi-active vibration control of a semi-submersible offshore wind turbine using a tuned liquid multi-column damper</h4>
-                                        <p class="publication-authors"><strong>A. Fath</strong>, E.A. Yazdi, M. Eghtesad</p>
-                                        <p class="publication-venue"><em>Ocean Engineering and Marine Energy</em>, 6(3), 243–262</p>
-                                        <div class="publication-abstract">
-                                            <p><strong>Summary:</strong> Proposes and evaluates a TLCD-based semi-active control strategy to mitigate vibrations in semi-submersible offshore wind turbines.</p>
-                                        </div>
-                                        <div class="publication-links">
-                                            <a href="https://doi.org/10.1007/s40722-020-00171-x" class="pub-link" target="_blank" rel="noopener noreferrer"><i class="fas fa-link"></i> DOI</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                                                <!-- 2017 Meccanica -->
-                        <div class="publication-item">
-                            <div class="publication-year">2017</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">Surface effect on the biaxial buckling and free vibration of FGM nanoplate embedded in visco‑Pasternak standard linear solid‑type of foundation</h4>
-                                        <p class="publication-authors">M. Hosseini, A. Jamalpoor, <strong>A. Fath</strong></p>
-                                        <p class="publication-venue"><em>Meccanica (Springer)</em></p>
-                                        <div class="publication-abstract">
-                                            <p><strong>Summary:</strong> Employs nonlocal elasticity with Gurtin–Murdoch surface elasticity to analyze biaxial buckling and free vibration of functionally graded nanoplates on a visco‑Pasternak foundation.</p>
-                                        </div>
-                                        <div class="publication-links">
-                                            <a href="#" class="pub-link" title="Springer Link"><i class="fas fa-external-link-alt"></i> Article</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Conference Publications -->
-                <div class="publication-category">
-                    <h3 class="category-title">Conference Publications</h3>
-                    <div class="publications-list">
-                        <!-- 2025 ASCE EMI: Bridge and Culvert Assessment -->
-                        <div class="publication-item">
-                            <div class="publication-year">2025</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">Automated Robot Teams and UAVs for Bridge and Culvert Assessment</h4>
-                                        <p class="publication-authors"><strong>A. Fath</strong>, E. Trombley, B. Gamble, T. Xia, D. Huston</p>
-                                        <p class="publication-venue"><em>ASCE Engineering Mechanics Institute (EMI) Conference 2025</em></p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 2025 ASCE EMI: Home Maintenance with IoT/AR/AI -->
-                        <div class="publication-item">
-                            <div class="publication-year">2025</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">Home Maintenance Aided by IoT and Robotic Sensing with Augmented Reality and AI‑Based Human Interfaces</h4>
-                                        <p class="publication-authors"><strong>A. Fath</strong>, P. O’Connor, S. Tanch, Y. Liu, T. Xia, D. Huston</p>
-                                        <p class="publication-venue"><em>ASCE Engineering Mechanics Institute (EMI) Conference 2025</em></p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 2024 EMI/PMC with details -->
-                        <div class="publication-item">
-                            <div class="publication-year">2024</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">Human Interface for Indoor Infrastructure Maintenance using Networked Sensors, Robots, and Augmented Reality</h4>
-                                        <p class="publication-authors"><strong>A. Fath</strong>, N. Hanna, Y. Liu, S. Tanch, T. Xia, D. Huston</p>
-                                        <p class="publication-venue"><em>EMI/PMC 2024: Engineering Mechanics Institute & Probabilistic Mechanics Conference</em> — May 30, 2024, p. 74</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 2023 ASCE EMI proceedings (Atlanta) -->
-                        <div class="publication-item">
-                            <div class="publication-year">2023</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">Monitoring Infrastructure using Augmented Reality in a Network of Microrobots with Visual Data Analysis</h4>
-                                        <p class="publication-authors"><strong>A. Fath</strong>, N.H.Y. Liu, S. Tanch, T. Xia, D. Huston</p>
-                                        <p class="publication-venue"><em>ASCE Engineering Mechanics Institute (EMI) Conference 2023, Atlanta, GA</em>, pp. 6–9</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 2019 ACEC -->
-                        <div class="publication-item">
-                            <div class="publication-year">2019</div>
-                            <div class="publication-content">
-                                <div class="publication-main">
-                                    <div class="publication-details">
-                                        <h4 class="publication-title">Control of a Semi‑submersible Offshore Wind Turbine with a Tuned Liquid Column Damper</h4>
-                                        <p class="publication-authors"><strong>A. Fath</strong>, M. Eghtesad, E.A. Yazdi</p>
-                                        <p class="publication-venue"><em>The 6th Annual Clean Energy Conference (ACEC 2019)</em></p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                
-                <div class="publications-cta">
-                    <a href="https://scholar.google.com/citations?user=f2PL_EAAAAAJ&hl=en" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                        <i class="fas fa-external-link-alt"></i> View All Publications
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Reviews Section -->
-    <section id="reviews" class="reviews">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Reviewer of the following journals:</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="reviews-content">
-                <ul>
-                    <li>Nature Communications, Nature Portfolio</li>
-                    <li>Sensors and Actuators A: Physical, Elsevier</li>
-                    <li>Measurement, Elsevier</li>
-                    <li>Industrial Robot, Emerald Group Publishing</li>
-                    <li>Ocean Engineering, Elsevier</li>
-                    <li>Sensors, MDPI</li>
-                    <li>Applied Sciences, MDPI</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Projects</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="projects-content">
-                <div class="projects-grid">
-                        <div class="project-card featured">
-                            <div class="project-content">
-                                <h4 class="project-title">Advanced Wireless Network</h4>
-                                <p class="project-meta">
-                                    <span class="project-duration">2022 - Present</span> | 
-                                    <span class="project-funding">NSF Grant $4 Million</span>
-                                </p>
-                                <p class="project-description">
-                                    Development of mobile robots and sensor nodes in an overlayed augmented reality wireless network, 
-                                    with a specific focus on structural health monitoring. This collaborative project involves 
-                                    three universities working together to create innovative solutions for structural assessment.
-                                </p>
-                                <div class="project-features">
-                                    <span class="feature-tag">Robotics</span>
-                                    <span class="feature-tag">Augmented Reality</span>
-                                    <span class="feature-tag">Structural Health Monitoring</span>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="project-card">
-                            <div class="project-content">
-                                <h4 class="project-title">Morphing Antennas for Space Deployments</h4>
-                                <p class="project-meta">
-                                    <span class="project-duration">2023 - Present</span> | 
-                                    <span class="project-funding">NASA Project</span>
-                                </p>
-                                <p class="project-description">
-                                    Designing and dynamic modeling of morphing antennas using novel mechanisms 
-                                    for space deployments. This NASA project focuses on developing innovative mechanism for releasing antennas.
-                                </p>
-                                <div class="project-features">
-                                    <span class="feature-tag">Releasing Mechanisms</span>
-                                    <span class="feature-tag">Morphing Antennas</span>
-                                    <span class="feature-tag">Dynamic Modeling</span>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="project-card">
-                            <div class="project-content">
-                                <h4 class="project-title">Mobility and Rehabilitation Robot for Paraplegic Patients</h4>
-                                <p class="project-meta">
-                                    <span class="project-duration">2018 - 2021</span> | 
-                                    
-                                </p>
-                                <p class="project-description">
-                                    Problem-solving efforts to improve mobility and rehabilitation robots to meet the unique 
-                                    needs of paraplegic patients. Collaborated closely to prototype a new model that can 
-                                    support customers with any level of paralysis.
-                                </p>
-                                <div class="project-features">
-                                    <span class="feature-tag">Medical Robotics</span>
-                                    <span class="feature-tag">Rehabilitation</span>
-                                    <span class="feature-tag">Accessibility</span>
-                                </div>
-                            </div>
-                        </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Certificates Section -->
-    <section id="certificates" class="certificates">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Certificates</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="certificates-content">
-                <div class="certificates-intro">
-                    <p>
-                        Professional certifications that demonstrate continuous learning and expertise.
-                    </p>
-                </div>
-                
-                <!-- Professional Certifications -->
-                <div class="certificates-category">
-                    <h3>Professional Certifications</h3>
-                    <ul class="certificates-list">
-                        <li><a href="https://www.coursera.org/account/accomplishments/certificate/AM5NWFLQ9W8A" target="_blank" rel="noopener">The Arduino Platform and C Programming</a> — University of California, Irvine</li>
-                        <li><a href="https://www.coursera.org/account/accomplishments/certificate/K8U4W99N87CE" target="_blank" rel="noopener">Control of Mobile Robots</a> — Georgia Institute of Technology</li>
-                        <li><a href="https://www.coursera.org/account/accomplishments/certificate/VSEEKP7V4B" target="_blank" rel="noopener">Introduction to Programming with MATLAB</a> — Vanderbilt University</li>
-                        <li><a href="https://www.coursera.org/account/accomplishments/certificate/R2B2BQ35Z3T3" target="_blank" rel="noopener">Renewable Energy and Green Building Entrepreneurship (with Honors)</a> — Duke University</li>
-                        <li><a href="https://www.coursera.org/account/accomplishments/certificate/ZEZSMM88CUN9" target="_blank" rel="noopener">Wind Energy</a> — Technical University of Denmark (DTU) </li>
-                        <li><a href="https://coursera.org/share/8667e6d1bd05d5cb7e5e00387548d0fc" target="_blank" rel="noopener">Introduction to the Internet of Things and Embedded Systems</a> — University of California, Irvine</li>
-                        <li><a href="https://coursera.org/share/7b8a54b05e6dcae0f1e8f311a052d030" target="_blank" rel="noopener">Essentials of Entrepreneurship: Thinking &amp; Action</a> — University of California, Irvine</li>
-                        <li><a href="https://coursera.org/share/39471bbb35b7795ccc470a4b4f13d7ad" target="_blank" rel="noopener">Learning How to Learn: Powerful mental tools to help you master tough subjects</a> — Deep Teaching Solutions</li>
-                        <li><a href="https://coursera.org/share/92da7c199f35a32190b63158741252d2" target="_blank" rel="noopener">The Raspberry Pi Platform and Python Programming for the Raspberry Pi</a> — University of California, Irvine</li>
-                        <li><a href="https://coursera.org/share/09e6bc09ef396897547e2e60bd2e9e9d" target="_blank" rel="noopener">Work Smarter, Not Harder: Time Management for Personal &amp; Professional Productivity</a> — University of California, Irvine</li>
-                        <li><a href="https://www.redcross.org/take-a-class/qrcode?certnumber=019GGT7" target="_blank" rel="noopener">Adult and Pediatric First Aid/CPR/AED</a> — American Red Cross</li>
-                        <li><a href="https://www.citiprogram.org/verify/?wacba1a64-62f8-46e3-9996-81486e695c89-47169345" target="_blank" rel="noopener">Responsible Conduct of Research (RCR) – Basic</a> — CITI Program</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Contact Information</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Email</h3>
-                            <p><a href="mailto:alireza.fath@uvm.edu">alireza.fath@uvm.edu</a></p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h3>Office</h3>
-                            <p>33 Colchester Ave<br>
-                            University of Vermont<br>
-                            Burlington, VT 05405</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="social-links">
-                    <h3>Professional Profiles</h3>
-                    <div class="social-grid">
-                        <a href="https://scholar.google.com/citations?user=f2PL_EAAAAAJ&hl=en" class="social-link" target="_blank" rel="noopener noreferrer">
-                            <i class="fas fa-graduation-cap"></i>
-                            <span>Google Scholar</span>
-                        </a>
-                        <a href="https://www.linkedin.com/in/alireza-fath/" class="social-link" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-linkedin"></i>
-                            <span>LinkedIn</span>
-                        </a>
-                        <a href="https://www.researchgate.net/profile/Alireza-Fath" class="social-link" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-researchgate"></i>
-                            <span>ResearchGate</span>
-                        </a>
-                        <a href="https://github.com/alireza-fath" class="social-link" target="_blank" rel="noopener noreferrer">
-                            <i class="fab fa-github"></i>
-                            <span>GitHub</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
+<script>
+const BIBTEX={
+fath2022:`@article{fath2022recent,
+  author  = {Fath, A. and Xia, T. and Li, W.},
+  title   = {Recent Advances in the Application of Piezoelectric Materials in Microrobotic Systems},
+  journal = {Micromachines},
+  year    = {2022}, volume = {13}, number = {9}, pages = {1422},
+  doi     = {10.3390/mi13091422}
+}`,
+fath2020:`@article{fath2020semi,
+  author  = {Fath, A. and Yazdi, E. A. and Eghtesad, M.},
+  title   = {Semi-active vibration control of a semi-submersible offshore wind turbine using a tuned liquid multi-column damper},
+  journal = {Journal of Ocean Engineering and Marine Energy},
+  year    = {2020}, volume = {6}, number = {3}, pages = {243--262},
+  doi     = {10.1007/s40722-020-00171-x}
+}`,
+fath2024indoor:`@article{fath2024indoor,
+  author  = {Fath, A. and Hanna, N. and Liu, Y. and Tanch, S. and Xia, T. and Huston, D.},
+  title   = {Indoor Infrastructure Maintenance Framework Using Networked Sensors, Robots, and Augmented Reality Human Interface},
+  journal = {Future Internet},
+  year    = {2024}, volume = {16}, number = {5}, pages = {170},
+  doi     = {10.3390/fi16050170}
+}`,
+fath2024marsbot:`@article{fath2024marsbot,
+  author  = {Fath, A. and Liu, Y. and Xia, T. and Huston, D.},
+  title   = {MARSBot: A Bristle-Bot Microrobot with Augmented Reality Steering Control for Wireless Structural Health Monitoring},
+  journal = {Micromachines},
+  year    = {2024}, volume = {15}, number = {2}, pages = {202},
+  doi     = {10.3390/mi15020202}
+}`,
+tanch2025:`@article{tanch2025gpr,
+  author  = {Tanch, S. and Fath, A. and Hanna, N. and Xia, T. and Huston, D.},
+  title   = {GPR Sensing and Visual Mapping Through 4G-LTE, 5G, Wi-Fi HaLow, and Wi-Fi Hotspots with Edge Computing and AR Representation},
+  journal = {Applied Sciences},
+  year    = {2025}, volume = {15}, number = {12}, pages = {6552},
+  doi     = {10.3390/app15126552}
+}`,
+macdonald2026:`@article{macdonald2026elastodynamic,
+  author  = {Macdonald, T. and Fath, A. and Hanna, N. and Huston, D.},
+  title   = {Elastodynamic Structural Deployment with Frangible Unfolding},
+  journal = {AIAA Journal},
+  year    = {2026}, volume = {64}, number = {5}, pages = {2927--2946},
+  doi     = {10.2514/1.J065857}
+}`,
+gould2026:`@article{gould2026transient,
+  author  = {Gould, A. H. and Fath, A.},
+  title   = {Transient Simulation and Optimization of Windage Loss in Flywheel Energy Storage Systems},
+  journal = {Inventions},
+  year    = {2026}, volume = {11}, number = {3}, pages = {63},
+  doi     = {10.3390/inventions11030063}
+}`,
+fath2025hesaric:`@article{fath2025hesaric,
+  author  = {Fath, A. and Sauter, C. and Liu, Y. and Gamble, B. and Burns, D. and Trombley, E. and Sathi, S. K. R. and Xia, T. and Huston, D.},
+  title   = {HeSARIC: A Heterogeneous Cyber--Physical Robotic Swarm Framework for Structural Health Monitoring with Augmented Reality Representation},
+  journal = {Micromachines},
+  year    = {2025}, volume = {16}, number = {4}, pages = {460},
+  doi     = {10.3390/mi16040460}
+}`};
+document.querySelectorAll('.bibbtn').forEach(b=>b.addEventListener('click',async()=>{
+  const txt=BIBTEX[b.dataset.bib]; if(!txt) return;
+  try{await navigator.clipboard.writeText(txt);}catch(e){
+    const ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}
+  const old=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=old,1600);
+}));
+</script>
+<style>.bibbtn{background:transparent;border:1px solid #b7ff2e;color:#b7ff2e;border-radius:999px;padding:5px 14px;font-size:13px;cursor:pointer}.bibbtn:hover{background:#b7ff2e;color:#071006}</style>
+</body></html>
